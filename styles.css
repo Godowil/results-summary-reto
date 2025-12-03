@@ -1,0 +1,232 @@
+:root{
+    --Lightred: hsl(0, 100%, 67%);
+    --Orangeyyellow: hsl(39, 100%, 56%);
+    --Greenteal: hsl(166, 100%, 37%);
+    --Cobaltblue: hsl(234, 85%, 45%);
+    --Lightslateblue-background: hsl(252, 100%, 67%);
+    --Lightroyalblue-background: hsl(241, 81%, 54%);
+    --Violetblue-circle: hsla(256, 72%, 46%, 1);
+    --Persianblue-circle: hsla(241, 72%, 46%, 0);
+    --White: hsl(0, 0%, 100%);
+    --Paleblue: hsl(221, 100%, 96%);
+    --Lightlavender: hsl(241, 100%, 89%);
+    --Darkgrayblue: hsl(224, 30%, 27%);
+    --Font-Family: "Hanken Grotesk"; 
+    --Color-fin:hsl(252, 100%, 67%); 
+    --Color-ini:hsl(241, 81%, 54%);
+    --mi-degradado: linear-gradient(to right,var(--Color-ini),var(--Color-fin));
+    --Shadow:hsla(219, 76%, 75%, 0.733);
+    --Color-Circle1:hsla(256, 72%, 46%, 1);
+    --Color-Circle2:hsla(241, 72%, 46%, 0);
+    --Circle-degra:linear-gradient(to bottom,var(--Color-Circle1),var(--Color-Circle2));
+    --Rosa:hsla(0, 76%, 92%, 0.486);
+    --RosaClaro:hsla(296, 81%, 99%, 0.979);
+    --VerdeClaro:hsl(167, 64%, 96%);
+    --GrisClaro:hsla(241, 64%, 98%, 0.993);
+    --Visual:hsla(233, 73%, 24%, 0.795);
+    --Hover-Btn:linear-gradient(to right,var(--Color-ini),var(--Color-fin));
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+    
+}
+@font-face {
+    font-family:"Hanken Grotesk";
+    font-display: swap;
+    font-style: normal;
+    font-weight: 500 700 800;
+    src: url(./assets/fonts/HankenGrotesk-VariableFont_wght.ttf);
+}
+body{
+    font-family: var(--Font-Family);
+    background-color: var(--Lightlavender);
+    
+    
+}
+.card{
+    background-color: var(--White);
+    margin: 0 auto;
+    
+}
+.result{
+    background: var(--mi-degradado);
+    color: var(--White);
+    padding: 24px 60px 42px;
+    text-align: center;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 0px 4px 90px var(--Shadow);
+
+}
+.titulo-one{
+    font-size: 20px;
+    color: var(--Lightlavender);
+    font-weight: 500;
+}
+.circle{
+    width: 136px;
+    height: 136px;
+    border-radius: 50%;
+    margin:24px auto ;
+    background-image:var(--Circle-degra);
+    display: grid;
+    place-content: center;
+
+
+}
+.result-cicle{
+    font-size: 54px;
+
+
+}
+.total{
+    color: var(--Lightlavender);
+    font-weight: 400;
+}
+.description-result{
+    font-size: 26px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+.text-description{
+    color: var(--Lightlavender);
+    font-size: 14px;
+    text-align: center;
+}
+.summary{
+    padding: 24px 30px 24px 30px ;
+}
+.title-two{
+    font-size:20px ;
+    margin-bottom: 24px;
+
+}
+.summary-description{
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+ 
+.summary-description.ray{
+    background-color:var(--Rosa);
+
+}
+.summary-description.brain{
+    background-color:var(--RosaClaro);
+
+}
+.summary-description.chat{
+    background-color:var(--VerdeClaro);
+
+}
+.summary-description.eye{
+    background-color:var(--GrisClaro);
+
+}
+.data{
+    display: flex;
+    gap: 14px;
+    font-weight: 700;
+    font-size: 18px;
+    
+}
+.data .reaction{
+    color: var(--Lightred);
+    
+}
+.data .memory{
+    color: var(--Orangeyyellow);
+
+}
+.data .verbal{
+    color: var(--Greenteal);
+}
+.data .visual{
+    color: var(--Visual);
+}
+p.percentage{
+    font-weight: 800;
+    font-size: 18px;
+
+    
+}
+span.hundred{
+    color: var(--Lightlavender);
+
+}
+.btn{
+    background-color: var(--Darkgrayblue);
+    color: var(--White);
+    width: 100%;
+    padding: 16px;
+    font-size: 18px;
+    border-radius: 8rem;
+    cursor: pointer;
+    border: none;
+    margin-top: 10px;
+   
+}
+.btn:hover{
+        background-color:var(--Lightroyalblue-background);
+    }
+
+    /*Desktop*/
+
+    @media(min-width: 750px){
+        body{
+            background-color: var(--Paleblue);
+            height: 100vh;
+            display: grid;
+            place-content: center;
+        }
+        .card{
+            width: 738px;
+            display: flex;
+            border-radius: 30px;
+            box-shadow: 20px 10px 95px var(--Shadow);
+        }
+        .result{
+            border-radius: 30px;
+            width: 366px;
+        }
+        .summary{
+            flex-grow: 1;
+        }
+        .titulo-one{
+            font-size: 24px;
+            margin-bottom: 30px;
+        }
+        .circle{
+            width: 196px;
+            height: 196px;
+            margin-bottom: 32px;
+        }
+        .result-cicle{
+        font-size: 68px;
+
+        }
+        .total{
+        font-size: 18px;
+        }
+        .description-result{
+            font-size: 30px;
+        }
+        .text-description{
+            font-size: 18px;
+        }
+        .title-two{
+            font-size: 24px;
+             margin-bottom: 28px;
+        }
+        .data{
+            font-size: 20px;
+            
+        }
+        .btn{
+            margin-top: 20px;
+        }
+    
+    }
